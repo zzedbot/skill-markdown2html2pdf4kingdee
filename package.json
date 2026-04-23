@@ -1,0 +1,22 @@
+{
+  "name": "markdown2html2pdf4kingdee",
+  "version": "1.0.0",
+  "description": "金蝶品牌风格 Markdown 转 PDF 工具",
+  "main": "scripts/md2pdf.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "markdown",
+    "pdf",
+    "kingdee",
+    "金蝶"
+  ],
+  "author": "Kingdee",
+  "license": "Proprietary",
+  "dependencies": {
+    "markdown-it": "^14.0.0",
+    "highlight.js": "^11.9.0",
+    "markdown-it-task-lists": "^2.1.1"
+  }
+}
